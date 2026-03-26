@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Piyush Bhavare | Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root {
+  --primary: #1a73e8;
+  --bg: #f5f7fb;
+  --text: #202124;
+  --card: #ffffff;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Google Sans', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* NAVBAR */
+nav {
+  position: fixed;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 92%;
+  padding: 12px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(12px);
+  border-radius: 40px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  z-index: 1000;
+}
+
+nav ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+}
+
+nav ul li a {
+  padding: 8px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  color: #5f6368;
+  transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* HERO SECTION */
+.hero {
+  min-height: 100vh;
+  padding: 120px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* LEFT TEXT */
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+}
+
+.hero-text span {
+  color: var(--primary);
+}
+
+.hero-text p {
+  margin-top: 15px;
+  color: #5f6368;
+  font-size: 18px;
+}
+
+/* RIGHT IMAGE */
+.hero-img {
+  flex: 1;
+  text-align: center;
+}
+
+.hero-img img {
+  width: 80%;
+  max-width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* BUTTON */
+.btn {
+  margin-top: 20px;
+  padding: 12px 28px;
+  border-radius: 25px;
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* SECTIONS */
+section {
+  padding: 100px 10%;
+  text-align: center;
+}
+
+/* TITLES */
+h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+/* CARDS */
+.skills, .projects {
+  display: grid;
+  gap: 20px;
+}
+
+.skills {
+  grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+}
+
+.projects {
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+}
+
+.skill-box, .project-box {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 16px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.skill-box:hover, .project-box:hover {
+  transform: translateY(-5px);
+}
+
+/* CONTACT */
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    display: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h3>💻 Piyush</h3>
+<ul>
+<li><a href="#home" class="active">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<div class="hero-text">
+<h1>Hi, I'm <span>Piyush</span></h1>
+<p>Diploma Student | Future Developer 🚀</p>
+<button class="btn">View My Work</button>
+</div>
+
+<div class="hero-img">
+<img src="https://i.imgur.com/2DhmtJ4.png" alt="profile">
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Me</h2>
+<p>I am a diploma student passionate about web development and coding.</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div class="skill-box">HTML</div>
+<div class="skill-box">CSS</div>
+<div class="skill-box">C Programming</div>
+<div class="skill-box">Problem Solving</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>Projects</h2>
+<div class="projects">
+<div class="project-box">Portfolio Website</div>
+<div class="project-box">E-commerce Website</div>
+<div class="project-box">Booking Website</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Me</h2>
+<form>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea placeholder="Message"></textarea>
+<button class="btn">Send</button>
+</form>
+</section>
+
+<footer>
+<p>©️ 2026 Piyush Bhavare</p>
+</footer>
+
+</body>
+</html>
